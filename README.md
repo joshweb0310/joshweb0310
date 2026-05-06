@@ -1,5 +1,5 @@
 # 👋 Hi, I’m **Joshua Webster**  
-### **Linux / Hosting Support Technician**
+### **Linux Support Technician | Webserver Deployment | Bash Automation**
 
 I work with multiple Debian‑based Linux distributions and build home‑lab environments to simulate real hosting‑support scenarios. My focus is on troubleshooting servers, configuring web services, diagnosing DNS/network issues, and helping users solve technical problems with patience and clarity.
 
